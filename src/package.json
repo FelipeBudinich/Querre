@@ -3,6 +3,7 @@
     "name": "Querre",
     "description": "QR code generator",
     "version": "1.0.0",
+    "license": "SEE LICENSE IN ../LICENSE",
     "window": {
         "icon": "media/gfx/icon.png",
         "toolbar": false,

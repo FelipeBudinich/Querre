@@ -32,9 +32,7 @@ Querre was developed using [node-webkit][2], [jquery.qrcode.js][3],
 
 ## License
 
-See [LICENSE][5] file.
-
-[5]: <https://github.com/FelipeBudinich/Querre/blob/master/LICENSE.md>
+Felipe Budinich’s original work is licensed under [MITNC-1.0](LICENSE). The third-party libraries and runtime listed above retain their own licenses.
 
 
 
